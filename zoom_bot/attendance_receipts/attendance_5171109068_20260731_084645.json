@@ -1,0 +1,12 @@
+{
+    "status": "ATTENDANCE_COMPLETED",
+    "student_name": "Satyaa Yadav",
+    "student_email": "b25bs3049@iitj.ac.in",
+    "zoom_meeting_id": "5171109068",
+    "joined_at": "2026-07-31 08:45:48",
+    "left_at": "2026-07-31 08:46:45",
+    "target_duration_mins": 45,
+    "actual_attended_mins": 0.0,
+    "attendance_percentage": 0.0,
+    "verified_by": "Zoom Auto-Attendee Engine"
+}
